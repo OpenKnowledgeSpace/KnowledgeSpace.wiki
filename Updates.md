@@ -1,11 +1,12 @@
 **Milestones and deliverables**
-**Aug 15**
+**Aug 15 deliverables**
 
 **Recurate of e-phys morphologies**
 
 * Update 20 Sept: v.01 exists, but not in NIF ontology
 
-**Aug 30** 
+**Aug 30 deliverables** 
+
 **Technical: Elastic search: all current ks data sources into elastic search and initial elastic search connection to KS**
 
 * Update 20 Sept: KS resources processed into biocaddie elastic search--Allen Cell Types, NeuroMorpho, Integrated Connectivity, and NeuroElectro
@@ -18,7 +19,7 @@
 
 **Use cases written up in KS wiki**
 
-**Sept 1** 
+**Sept 1 deliverables** 
 
 **Technical: Elastic search: ontology mappings: get them into the mapping store populated, elastic search enhanced** 
 
@@ -32,7 +33,7 @@
 
 * Update 28 Sept: Working on a manuscript. First draft done. Will start pulling neurons in NIF ontology, NeuroLex, and HBP to phenotype representation
 
-**Sept 15** 
+**Sept 15 deliverables** 
 
 **User Interface: neuron template through UI**
 
@@ -40,7 +41,7 @@
 
 * Update 28 Sept: Tom will work with Willy this week to get this started (will work on elastic search and formatting for the neuron and brain parcellation pages).
 
-**Oct 15**
+**Oct 15 deliverables**
 
 **Content: Mapping of ontology to data sources**
 
@@ -50,7 +51,7 @@
 
 * Update 20 Sept: on track
 
-**Nov 1** 
+**Nov 1 deliverables** 
 
 **Technical: v.0.5 golden master due**
 
@@ -58,7 +59,7 @@
 
 **Content: neuron ontology v.1.0**
 
-**Nov 12**
+**Nov 12 deliverables**
 
 **v.0.5 release at SfN: Ability to comment included, must have permission to annotate**
 
