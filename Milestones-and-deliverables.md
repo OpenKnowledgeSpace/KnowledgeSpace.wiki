@@ -6,7 +6,7 @@
  - **Content:** Neuron ontology (will live in nif neuron ontology) v. 0.1 and Allen transcriptome data (Tom will look into this)
  - Use cases written up in KS wiki
 
-**Sep 1** 
+**Sept 1** 
  - **Technical:** Elastic search, ontology mappings, get them into the mapping store populated, elastic search enhanced 
  - **User Interface:** Facited search results
  - **Content:** Neuron ontology and curation of neuron ontology (Sean, Maryann, Tom). 
